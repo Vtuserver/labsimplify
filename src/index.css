@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme{--color-brand:#1769AA;--color-brand2:#3289D4;--color-tint:#EAF4FC;--color-bg:#F7FAFD;--color-ink:#243447;--color-muted:#718096;--color-warn:#F4B740;--color-crit:#DC5555;--color-ok:#27A878;--font-sans:Figtree,system-ui,sans-serif}
+body{background:var(--color-bg);color:var(--color-ink)}
+@layer components{
+.card{@apply rounded-2xl bg-white p-5 shadow-sm ring-1 ring-tint}
+.btn{@apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3 font-semibold text-white transition hover:bg-brand2 disabled:opacity-50}
+.btn2{@apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-brand/30 bg-white px-5 py-3 font-semibold text-brand hover:bg-tint}
+.input{@apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5}
+}
+@media print{nav,footer,.no-print{display:none!important}.card{break-inside:avoid;box-shadow:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
